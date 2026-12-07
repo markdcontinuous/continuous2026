@@ -44,6 +44,7 @@ One file per working day, kept by Claude. The aim is a second brain: what got do
 | [2026-10-27](2026-10-27.md) | OpCon Connector Sim V2: MCP Advanced in Skilljar. |
 | [2026-12-03](2026-12-03.md) | Kristin walked through Skilljar; go for VisualCron Courses 4 to 13, she replaces the videos on YouTube later; Roy to give her admin access. Product filter for Growth All courses raised by Merly and Roy. |
 | [2026-12-04](2026-12-04.md) | VisualCron Course 4 cheat sheet first draft (4 pages, PDF), from the transcripts only; words at the open CHECK spots left out until Mark listens on Mon 7 Dec. |
+| [2026-12-07](2026-12-07.md) | Head start on Course 4 build: course and 10 lessons in Skilljar on test (not published), tile made. Mark reviews the cheat sheet and CHECK spots today. |
 
 No entry means no work that day (27 Sept, 29 Sept and 4 Oct had no sessions; 11 and 12 Oct had no sessions).
 
