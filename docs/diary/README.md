@@ -45,7 +45,8 @@ One file per working day, kept by Claude. The aim is a second brain: what got do
 | [2026-12-03](2026-12-03.md) | Kristin walked through Skilljar; go for VisualCron Courses 4 to 13, she replaces the videos on YouTube later; Roy to give her admin access. Product filter for Growth All courses raised by Merly and Roy. |
 | [2026-12-04](2026-12-04.md) | VisualCron Course 4 cheat sheet first draft (4 pages, PDF), from the transcripts only; words at the open CHECK spots left out until Mark listens on Mon 7 Dec. |
 | [2026-12-07](2026-12-07.md) | Head start on Course 4 build: course and 10 lessons in Skilljar on test (not published), tile made. Mark reviews the cheat sheet and CHECK spots today. |
-| [2026-12-08](2026-12-08.md) | Course 4 published on test by direct link; rule: publish new courses on test straight away. |
+| [2026-12-08](2026-12-08.md) | Course 4 done on test (sweep clean, 3-question quiz, descriptions); Course 5 started early; rule: publish new courses on test straight away. |
+| [2026-12-09](2026-12-09.md) | Course 5 Lesson 1 transcript done (two CHECK spots); Lessons 2 to 4 under way. |
 
 No entry means no work that day (27 Sept, 29 Sept and 4 Oct had no sessions; 11 and 12 Oct had no sessions).
 
