@@ -5,6 +5,8 @@ Edit the originals in Documents\Diary, then run `perl tools/publish-docs.pl` in 
 
 - [README.md](diary/README.md)
 - [IDEAS.md](diary/IDEAS.md)
+- [2026-12-18.md](diary/2026-12-18.md)
+- [2026-12-15.md](diary/2026-12-15.md)
 - [2026-12-14.md](diary/2026-12-14.md)
 - [2026-12-11.md](diary/2026-12-11.md)
 - [2026-12-10.md](diary/2026-12-10.md)
